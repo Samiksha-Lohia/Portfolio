@@ -1,0 +1,54 @@
+:root {
+  /* Colors */
+  --bg: #0E0E0E;
+  --surface: #161616;
+  --surface-2: #1D1D1D;
+  --fg: #f2efe9;
+  --fg-2: rgba(242, 239, 233, 0.68);
+  --fg-3: rgba(242, 239, 233, 0.44);
+  --line: rgba(242, 239, 233, 0.12);
+  --line-2: rgba(242, 239, 233, 0.24);
+  --ink: #0E0E0E;
+  --ink-2: rgba(14, 14, 14, 0.7);
+  --ink-3: rgba(14, 14, 14, 0.5);
+  --blue: #5227FF;
+  --green: #3dff8a;
+
+  /* Typography */
+  --display: "Anton", "Arial Narrow", sans-serif;
+  --sans: "Onest", system-ui, -apple-system, sans-serif;
+  --mono: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --t-h2: clamp(42px, 6vw, 108px);
+  --t-h3: clamp(24px, 2.4vw, 38px);
+  --t-lede: clamp(19px, 1.6vw, 26px);
+  --t-body: clamp(15px, 1.05vw, 18px);
+  --t-ui: 15px;
+  --t-label: 12px;
+  --ctl-h: 44px;
+
+  /* 8px-based Spacing Scale */
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 24px;
+  --s-6: 32px;
+  --s-7: 48px;
+  --s-8: 64px;
+  --s-9: 96px;
+
+  --gut: clamp(16px, 3vw, 48px);
+  --sec-y: clamp(96px, 14vh, 176px);
+  --head-gap: clamp(48px, 8vh, 96px);
+  --stack: clamp(24px, 3vh, 32px);
+
+  /* Radii & Easing */
+  --r-sm: 8px;
+  --r-md: 14px;
+  --r-lg: 22px;
+  --r-pill: 999px;
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+
+  color-scheme: dark;
+}

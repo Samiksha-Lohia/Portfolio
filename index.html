@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Samiksha Lohia — Computer Science undergraduate building full-stack applications, backend systems, and AI-integrated software." />
+  <title>Samiksha Lohia — Software Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Geist+Mono:wght@400;500&family=Onest:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/tokens.css" />
+  <link rel="stylesheet" href="./css/base.css" />
+  <link rel="stylesheet" href="./css/sections.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Preloader -->
+  <div class="pre" id="preloader" aria-hidden="true">
+    <svg class="pre__svg" preserveAspectRatio="none">
+      <path class="pre__curve" id="pre-curve" d="M0 0 L100 0 L100 100 L0 100 Z"></path>
+    </svg>
+    <div class="pre__inner">
+      <span class="pre__dot"></span>
+      <span class="pre__word" id="pre-word">Hello</span>
+    </div>
+  </div>
+
+  <!-- Custom Cursor -->
+  <div class="cursor" id="cursor" aria-hidden="true">
+    <span class="cursor__label" id="cursor-label"></span>
+  </div>
+
+  <!-- Sticky Navigation -->
+  <header class="nav" id="nav">
+    <nav class="idx" id="idx" aria-label="Primary sections">
+      <span class="idx__marker" id="idx-marker" aria-hidden="true"></span>
+      <a href="#top" class="idx__link is-active" data-idx="0">
+        <span class="idx__roll"><span>Intro</span><span>Intro</span></span>
+      </a>
+      <a href="#about" class="idx__link" data-idx="1">
+        <span class="idx__roll"><span>About</span><span>About</span></span>
+      </a>
+      <a href="#experience" class="idx__link" data-idx="2">
+        <span class="idx__roll"><span>Experience</span><span>Experience</span></span>
+      </a>
+      <a href="#work" class="idx__link" data-idx="3">
+        <span class="idx__roll"><span>Work</span><span>Work</span></span>
+      </a>
+      <a href="#toolbox" class="idx__link" data-idx="4">
+        <span class="idx__roll"><span>Toolbox</span><span>Toolbox</span></span>
+      </a>
+      <a href="#contact" class="idx__link" data-idx="5">
+        <span class="idx__roll"><span>Contact</span><span>Contact</span></span>
+      </a>
+    </nav>
+
+    <div class="nav__right">
+      <a href="./resume.pdf" target="_blank" rel="noopener noreferrer" class="nav__cta" data-magnetic>
+        R&eacute;sum&eacute;
+      </a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 01. HERO -->
+    <section id="top" class="hero" data-scene="0" aria-labelledby="hero-name">
+      <canvas class="hero__gl" id="hero-gl" aria-hidden="true"></canvas>
+
+      <div class="hero__in">
+        <div class="hero__eyebrow label">
+          <span class="hero__status">
+            <span class="hero__dot" aria-hidden="true"></span>
+            Vadodara, Gujarat &middot; B.Tech CSE (2024&ndash;2028)
+          </span>
+          <span class="hero__now">Parul University &middot; CGPA 9.09/10</span>
+        </div>
+
+        <h1 class="hero__name" id="hero-name">Samiksha Lohia</h1>
+
+        <div class="hero__row">
+          <p class="hero__pitch">
+            <span class="hero__type" id="hero-type">Full-Stack &amp; AI Systems</span><span class="hero__caret" aria-hidden="true"></span>
+            &mdash; I build full-stack applications and backend systems, focusing on practical problem-solving through software engineering and AI integration.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#work" class="btn btn--primary" data-magnetic>View Work &darr;</a>
+            <a href="#contact" class="btn" data-magnetic>Get in Touch</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__ui label">
+        <span>Scroll to explore</span>
+        <ul class="hero__links" aria-label="Profiles">
+          <li><a href="https://github.com/Samiksha-Lohia" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/samikshalohia/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          <li><a href="https://leetcode.com/u/Samiksha_lohia/" target="_blank" rel="noopener noreferrer">LeetCode</a></li>
+          <li><a href="https://www.geeksforgeeks.org/profile/samikshal9o3l" target="_blank" rel="noopener noreferrer">GeeksforGeeks</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 02. ABOUT -->
+    <section id="about" class="about" data-scene="1" aria-labelledby="about-heading">
+      <div class="wrap">
+        <header class="sec-head">
+          <h2 id="about-heading" data-split>About</h2>
+          <span class="sec-kicker label" data-decode="01 // Engineering practical software">01 // Engineering practical software</span>
+        </header>
+
+        <p class="about__lede" data-read>
+          I&rsquo;m a Computer Science undergraduate at Parul University who enjoys building software that solves practical problems. My experience includes developing full-stack applications, designing backend workflows, working with databases, and integrating AI capabilities into applications.
+        </p>
+
+        <div class="about__stack" aria-label="Focus areas">
+          <span class="tape">01 // Full-Stack Development</span>
+          <span class="tape">02 // Backend &amp; System Design</span>
+          <span class="tape">03 // AI &amp; LLM Applications</span>
+        </div>
+
+        <dl class="figures" aria-label="Key numbers">
+          <div class="figure">
+            <dt class="figure__lbl label">Academic CGPA</dt>
+            <dd class="figure__val" data-count="9.09" data-decimals="2" data-suffix="/10">9.09/10</dd>
+          </div>
+          <div class="figure">
+            <dt class="figure__lbl label">Featured Projects</dt>
+            <dd class="figure__val" data-count="3" data-decimals="0">3</dd>
+          </div>
+          <div class="figure">
+            <dt class="figure__lbl label">CoachIn / 21,000+</dt>
+            <dd class="figure__val">Top 100</dd>
+          </div>
+          <div class="figure">
+            <dt class="figure__lbl label">CoachIn Hackathon</dt>
+            <dd class="figure__val">2nd Prize</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- 03. EXPERIENCE (Light Panel) -->
+    <div class="exp-wrap" data-scene="2">
+      <section id="experience" class="exp" aria-labelledby="experience-heading">
+        <div class="wrap">
+          <header class="sec-head">
+            <h2 id="experience-heading" data-split>Experience</h2>
+            <span class="sec-kicker label" data-decode="02 // Mentorship &amp; Hackathon">02 // Mentorship &amp; Hackathon</span>
+          </header>
+
+          <div class="xp__list">
+            <div class="xp__rule" aria-hidden="true"></div>
+
+            <article class="xp__row">
+              <span class="xp__num">01</span>
+              <div>
+                <h3 class="xp__role">LinkedIn CoachIn Mentorship Program</h3>
+                <p class="xp__org">LinkedIn</p>
+              </div>
+              <ul class="xp__bullets">
+                <li>Selected among the Top 100 out of 21,000+ applicants, with mentorship from LinkedIn engineers on DSA, interviews, and career growth.</li>
+                <li>Collaborated with a cross-functional team to build SETU, an AI-powered recruitment platform connecting labour and professional workers with recruiters through a mobile app and recruiter dashboard.</li>
+                <li>Contributed to team coordination and product execution, aligning development across candidate and recruiter workflows while iterating on features based on team feedback and testing.</li>
+                <li>Built a voice-to-structured-data pipeline that converts multilingual candidate speech into structured profiles, contributing to 2nd place in the Ready-to-Launch category for delivering a working end-to-end product.</li>
+              </ul>
+              <span class="xp__badge xp__badge--accent">2026 &middot; 2nd Prize Hackathon</span>
+            </article>
+
+            <div class="xp__rule" aria-hidden="true"></div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- 04. WORK (Pinned 3D Spiral Ring) -->
+    <section id="work" class="work" data-scene="3" aria-labelledby="work-heading">
+      <div class="wrap">
+        <header class="sec-head">
+          <h2 id="work-heading" data-split>Selected Work</h2>
+          <span class="sec-kicker label" data-decode="03 // 3 Featured Projects">03 // 3 Featured Projects</span>
+        </header>
+      </div>
+
+      <div class="ring" id="ring">
+        <div class="ring__spin" id="ring-spin">
+          <!-- Card 01: KharchaSaathi -->
+          <article class="card" style="--i: 0;" data-card="0" data-cursor="Drag">
+            <div class="card__in">
+              <div class="card__vis">
+                <span class="card__idx label">01 / KharchaSaathi</span>
+                <div class="card__diagram" aria-hidden="true">
+                  <div class="card__node"><span>WhatsApp / Voice</span><span>WhatsApp API</span></div>
+                  <div class="card__node"><span>NLP &amp; Receipts</span><span>Groq + OpenRouter</span></div>
+                  <div class="card__node"><span>Balances &amp; Split</span><span>FastAPI + Postgres</span></div>
+                </div>
+              </div>
+              <div class="card__body">
+                <div>
+                  <p class="card__role label">Developer</p>
+                  <h3 class="card__title">KharchaSaathi</h3>
+                  <p class="card__d">
+                    An AI-powered WhatsApp group expense management system that converts natural-language expense messages into structured transactions, calculates individual balances, and automates group debt settlement. Supports receipt-based expense entry and voice notes.
+                  </p>
+                </div>
+                <ul class="card__tags" aria-label="KharchaSaathi tech stack">
+                  <li>Python</li>
+                  <li>FastAPI</li>
+                  <li>PostgreSQL</li>
+                  <li>Redis</li>
+                  <li>Docker</li>
+                  <li>OpenRouter</li>
+                  <li>Groq</li>
+                  <li>WhatsApp API</li>
+                </ul>
+                <div class="card__links">
+                  <a href="https://kharchasaathi.onrender.com/" target="_blank" rel="noopener noreferrer" class="btn btn--primary">Live Demo</a>
+                  <a href="https://github.com/Samiksha-Lohia/KharchaSaathi" target="_blank" rel="noopener noreferrer" class="btn">GitHub</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 02: SETU -->
+          <article class="card" style="--i: 1;" data-card="1" data-cursor="Drag">
+            <div class="card__in">
+              <div class="card__vis">
+                <span class="card__idx label">02 / SETU</span>
+                <div class="card__diagram" aria-hidden="true">
+                  <div class="card__node"><span>Multilingual Voice</span><span>Onboarding</span></div>
+                  <div class="card__node"><span>Profiling &amp; Match</span><span>Google GenAI + Groq</span></div>
+                  <div class="card__node"><span>Resume Output</span><span>REST APIs</span></div>
+                </div>
+              </div>
+              <div class="card__body">
+                <div>
+                  <p class="card__role label">Team Developer / Co-developer</p>
+                  <h3 class="card__title">SETU</h3>
+                  <p class="card__d">
+                    An AI-powered recruitment platform connecting workers and professionals with recruiters through multilingual voice-based onboarding, candidate profiling, job matching, and automated resume generation.
+                  </p>
+                </div>
+                <ul class="card__tags" aria-label="SETU tech stack">
+                  <li>Google Generative AI</li>
+                  <li>Groq SDK</li>
+                  <li>REST APIs</li>
+                </ul>
+                <div class="card__links">
+                  <a href="https://github.com/Samiksha-Lohia/setu" target="_blank" rel="noopener noreferrer" class="btn btn--primary">GitHub Repo</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 03: Storyloom -->
+          <article class="card" style="--i: 2;" data-card="2" data-cursor="Drag">
+            <div class="card__in">
+              <div class="card__vis">
+                <span class="card__idx label">03 / Storyloom</span>
+                <div class="card__diagram" aria-hidden="true">
+                  <div class="card__node"><span>Manuscripts</span><span>React.js</span></div>
+                  <div class="card__node"><span>Queue &amp; Realtime</span><span>BullMQ + Socket.IO</span></div>
+                  <div class="card__node"><span>Plot &amp; Characters</span><span>LLM + Vectors</span></div>
+                </div>
+              </div>
+              <div class="card__body">
+                <div>
+                  <p class="card__role label">Full-Stack Developer</p>
+                  <h3 class="card__title">Storyloom</h3>
+                  <p class="card__d">
+                    An intelligent story reading and publishing platform that helps writers organize manuscripts, analyze story structures, identify characters and relationships, and detect potential plot inconsistencies. It also provides readers with personalized reading features and supports publisher-writer interactions.
+                  </p>
+                </div>
+                <ul class="card__tags" aria-label="Storyloom tech stack">
+                  <li>React.js</li>
+                  <li>Node.js</li>
+                  <li>Express.js</li>
+                  <li>MongoDB</li>
+                  <li>Redis</li>
+                  <li>BullMQ</li>
+                  <li>Socket.IO</li>
+                  <li>LLM APIs</li>
+                  <li>Vector Embeddings</li>
+                </ul>
+                <div class="card__links">
+                  <a href="https://storyloom-sable.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn--primary">Live Demo</a>
+                  <a href="https://github.com/Samiksha-Lohia/Storyloom" target="_blank" rel="noopener noreferrer" class="btn">GitHub</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 04: More on GitHub -->
+          <article class="card card--more" style="--i: 3;" data-card="3">
+            <div class="card__in">
+              <div class="card__body">
+                <div>
+                  <p class="card__idx label">04 / Repositories</p>
+                  <h3 class="card__title">More on GitHub</h3>
+                  <p class="card__d">
+                    Explore additional repositories, backend experiments, and open-source work on GitHub.
+                  </p>
+                </div>
+                <div class="card__links">
+                  <a href="https://github.com/Samiksha-Lohia" target="_blank" rel="noopener noreferrer" class="btn">Open GitHub &rarr;</a>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="ring__hud">
+          <span class="ring__count" id="ring-count">01 / 04</span>
+          <span class="ring__hint label">Scroll to rotate ring</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05. TOOLBOX (Matter.js Physics Pill Bin) -->
+    <section id="toolbox" class="play" data-scene="4" aria-labelledby="toolbox-heading">
+      <div class="wrap">
+        <div class="play__head">
+          <div>
+            <h2 id="toolbox-heading" data-split style="font-size: var(--t-h2); line-height: 0.88;">Toolbox</h2>
+          </div>
+          <ul class="play__keys" aria-label="Skill categories">
+            <li class="play__key"><i style="background: #5227FF;"></i>Languages 3</li>
+            <li class="play__key"><i style="background: #3dff8a;"></i>Frameworks 4</li>
+            <li class="play__key"><i style="background: #38bdf8;"></i>Databases 2</li>
+            <li class="play__key"><i style="background: #f472b6;"></i>AI / ML 5</li>
+            <li class="play__key"><i style="background: #facc15;"></i>Tools 8</li>
+          </ul>
+        </div>
+
+        <div class="play__bar">
+          <span class="label" style="color: var(--fg-3);">04 // Drag, throw, or shake the pills</span>
+          <button type="button" class="btn" id="shake-btn">Shake it</button>
+        </div>
+
+        <div class="play__bin" id="play-bin" data-cursor="Drag">
+          <span class="play__corner label" aria-hidden="true">Gravity // Matter.js</span>
+          <ul class="play__static" id="play-static">
+            <!-- Languages (3) -->
+            <li class="pill pill--lang" data-cat="lang">C++</li>
+            <li class="pill pill--lang" data-cat="lang">Python</li>
+            <li class="pill pill--lang" data-cat="lang">JavaScript</li>
+            <!-- Frameworks (4) -->
+            <li class="pill pill--fw" data-cat="fw">React.js</li>
+            <li class="pill pill--fw" data-cat="fw">Node.js</li>
+            <li class="pill pill--fw" data-cat="fw">Express.js</li>
+            <li class="pill pill--fw" data-cat="fw">FastAPI</li>
+            <!-- Databases (2) -->
+            <li class="pill pill--data" data-cat="data">MongoDB</li>
+            <li class="pill pill--data" data-cat="data">PostgreSQL</li>
+            <!-- AI / ML (5) -->
+            <li class="pill pill--ml" data-cat="ml">LLM Integration</li>
+            <li class="pill pill--ml" data-cat="ml">Prompt Engineering</li>
+            <li class="pill pill--ml" data-cat="ml">Vector Embeddings</li>
+            <li class="pill pill--ml" data-cat="ml">Semantic Retrieval</li>
+            <li class="pill pill--ml" data-cat="ml">Google Generative AI</li>
+            <!-- Tools (8) -->
+            <li class="pill pill--soft" data-cat="soft">Git</li>
+            <li class="pill pill--soft" data-cat="soft">GitHub</li>
+            <li class="pill pill--soft" data-cat="soft">Docker</li>
+            <li class="pill pill--soft" data-cat="soft">Redis</li>
+            <li class="pill pill--soft" data-cat="soft">BullMQ</li>
+            <li class="pill pill--soft" data-cat="soft">Socket.IO</li>
+            <li class="pill pill--soft" data-cat="soft">REST APIs</li>
+            <li class="pill pill--soft" data-cat="soft">Postman</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06. CONTACT -->
+    <section id="contact" class="contact" data-scene="5" aria-labelledby="contact-heading">
+      <div class="wrap">
+        <header class="sec-head">
+          <h2 id="contact-heading" data-split>Contact</h2>
+          <span class="sec-kicker label" data-decode="05 // Let's build something practical">05 // Let&rsquo;s build something practical</span>
+        </header>
+
+        <div class="contact__grid">
+          <div class="contact__info">
+            <p class="contact__lede">
+              Open to software engineering opportunities, backend/full-stack collaboration, and AI-integrated product work.
+            </p>
+
+            <div class="mailbox">
+              <a href="mailto:samikshalohia2006@gmail.com" class="mailbox__addr">
+                samikshalohia2006@gmail.com
+              </a>
+              <div class="mailbox__actions">
+                <button
+                  type="button"
+                  class="btn btn--primary"
+                  id="copy-email"
+                  data-email="samikshalohia2006@gmail.com"
+                >
+                  Copy email
+                </button>
+                <span class="mailbox__status label" id="copy-status" role="status" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="tiles" aria-label="Social and profile links">
+              <a href="https://www.linkedin.com/in/samikshalohia/" target="_blank" rel="noopener noreferrer" class="tile">
+                <span class="tile__k label">01 / Network</span>
+                <span class="tile__v">LinkedIn &rarr;</span>
+              </a>
+              <a href="https://github.com/Samiksha-Lohia" target="_blank" rel="noopener noreferrer" class="tile">
+                <span class="tile__k label">02 / Code</span>
+                <span class="tile__v">GitHub &rarr;</span>
+              </a>
+              <a href="https://leetcode.com/u/Samiksha_lohia/" target="_blank" rel="noopener noreferrer" class="tile">
+                <span class="tile__k label">03 / DSA</span>
+                <span class="tile__v">LeetCode &rarr;</span>
+              </a>
+              <a href="https://www.geeksforgeeks.org/profile/samikshal9o3l" target="_blank" rel="noopener noreferrer" class="tile">
+                <span class="tile__k label">04 / Practice</span>
+                <span class="tile__v">GeeksforGeeks &rarr;</span>
+              </a>
+              <a href="./resume.pdf" target="_blank" rel="noopener noreferrer" class="tile">
+                <span class="tile__k label">05 / CV</span>
+                <span class="tile__v">R&eacute;sum&eacute; PDF &rarr;</span>
+              </a>
+              <a href="mailto:samikshalohia2006@gmail.com" class="tile">
+                <span class="tile__k label">06 / Direct</span>
+                <span class="tile__v">Email &rarr;</span>
+              </a>
+            </div>
+
+            <p class="contact__clock label" id="ist-clock">Vadodara, IN &middot; --:-- IST</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot__in label">
+      <span>&copy; 2026 Samiksha Lohia &middot; Vadodara, IN</span>
+      <a href="#top" class="foot__top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>
